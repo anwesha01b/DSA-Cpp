@@ -276,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/anwesha01b/DSA-C-/tree/master/0042-trapping-rain-water) |
 | [0143-reorder-list](https://github.com/anwesha01b/DSA-C-/tree/master/0143-reorder-list) |
 | [0155-min-stack](https://github.com/anwesha01b/DSA-C-/tree/master/0155-min-stack) |
+| [0232-implement-queue-using-stacks](https://github.com/anwesha01b/DSA-C-/tree/master/0232-implement-queue-using-stacks) |
 | [0394-decode-string](https://github.com/anwesha01b/DSA-C-/tree/master/0394-decode-string) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/anwesha01b/DSA-C-/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/anwesha01b/DSA-C-/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -342,12 +343,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/anwesha01b/DSA-C-/tree/master/0232-implement-queue-using-stacks) |
 | [0387-first-unique-character-in-a-string](https://github.com/anwesha01b/DSA-C-/tree/master/0387-first-unique-character-in-a-string) |
 | [0918-maximum-sum-circular-subarray](https://github.com/anwesha01b/DSA-C-/tree/master/0918-maximum-sum-circular-subarray) |
 ## Design
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/anwesha01b/DSA-C-/tree/master/0155-min-stack) |
+| [0232-implement-queue-using-stacks](https://github.com/anwesha01b/DSA-C-/tree/master/0232-implement-queue-using-stacks) |
 | [0303-range-sum-query-immutable](https://github.com/anwesha01b/DSA-C-/tree/master/0303-range-sum-query-immutable) |
 ## Linked List
 |  |
