@@ -346,12 +346,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0232-implement-queue-using-stacks](https://github.com/anwesha01b/DSA-C-/tree/master/0232-implement-queue-using-stacks) |
 | [0387-first-unique-character-in-a-string](https://github.com/anwesha01b/DSA-C-/tree/master/0387-first-unique-character-in-a-string) |
 | [0918-maximum-sum-circular-subarray](https://github.com/anwesha01b/DSA-C-/tree/master/0918-maximum-sum-circular-subarray) |
+| [0933-number-of-recent-calls](https://github.com/anwesha01b/DSA-C-/tree/master/0933-number-of-recent-calls) |
 ## Design
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/anwesha01b/DSA-C-/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/anwesha01b/DSA-C-/tree/master/0232-implement-queue-using-stacks) |
 | [0303-range-sum-query-immutable](https://github.com/anwesha01b/DSA-C-/tree/master/0303-range-sum-query-immutable) |
+| [0933-number-of-recent-calls](https://github.com/anwesha01b/DSA-C-/tree/master/0933-number-of-recent-calls) |
 ## Linked List
 |  |
 | ------- |
@@ -398,4 +400,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/anwesha01b/DSA-C-/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+## Data Stream
+|  |
+| ------- |
+| [0933-number-of-recent-calls](https://github.com/anwesha01b/DSA-C-/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->
