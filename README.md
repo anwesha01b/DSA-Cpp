@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/anwesha01b/DSA-C-/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/anwesha01b/DSA-C-/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/anwesha01b/DSA-C-/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/anwesha01b/DSA-C-/tree/master/0027-remove-element) |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/anwesha01b/DSA-C-/tree/master/0001-two-sum) |
 | [0076-minimum-window-substring](https://github.com/anwesha01b/DSA-C-/tree/master/0076-minimum-window-substring) |
 | [0138-copy-list-with-random-pointer](https://github.com/anwesha01b/DSA-C-/tree/master/0138-copy-list-with-random-pointer) |
 | [0169-majority-element](https://github.com/anwesha01b/DSA-C-/tree/master/0169-majority-element) |
