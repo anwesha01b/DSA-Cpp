@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/anwesha01b/DSA-C-/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/anwesha01b/DSA-C-/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/anwesha01b/DSA-C-/tree/master/0042-trapping-rain-water) |
+| [0049-group-anagrams](https://github.com/anwesha01b/DSA-C-/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/anwesha01b/DSA-C-/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/anwesha01b/DSA-C-/tree/master/0054-spiral-matrix) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/anwesha01b/DSA-C-/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/anwesha01b/DSA-C-/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/anwesha01b/DSA-C-/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/anwesha01b/DSA-C-/tree/master/0076-minimum-window-substring) |
 | [0138-copy-list-with-random-pointer](https://github.com/anwesha01b/DSA-C-/tree/master/0138-copy-list-with-random-pointer) |
 | [0169-majority-element](https://github.com/anwesha01b/DSA-C-/tree/master/0169-majority-element) |
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/anwesha01b/DSA-C-/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/anwesha01b/DSA-C-/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/anwesha01b/DSA-C-/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/anwesha01b/DSA-C-/tree/master/0229-majority-element-ii) |
@@ -232,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/anwesha01b/DSA-C-/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/anwesha01b/DSA-C-/tree/master/0058-length-of-last-word) |
 | [0076-minimum-window-substring](https://github.com/anwesha01b/DSA-C-/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/anwesha01b/DSA-C-/tree/master/0125-valid-palindrome) |
